@@ -53,14 +53,14 @@ export const PriceDisplay: React.FC<PriceDisplayProps> = ({ result, onSaveHistor
   };
 
   return (
-    <div className="glass-card price-display-card" style={{ padding: '28px', color: 'white', overflow: 'hidden', position: 'relative' }}>
+    <div className="glass-card price-display-card" style={{ padding: '28px', color: 'var(--text-main)', overflow: 'hidden', position: 'relative' }}>
       {/* Background Gradient Effect */}
       <div className="card-glow-bg"></div>
 
       <div style={{ position: 'relative', zIndex: 1, display: 'flex', flexDirection: 'column', gap: '20px' }}>
         {/* Top Header / Badge */}
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid rgba(255, 255, 255, 0.08)', paddingBottom: '12px' }}>
-          <span style={{ fontSize: '11px', fontWeight: 700, letterSpacing: '1.5px', color: 'rgba(255, 255, 255, 0.45)', textTransform: 'uppercase' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid var(--border-card)', paddingBottom: '12px' }}>
+          <span style={{ fontSize: '11px', fontWeight: 700, letterSpacing: '1.5px', color: 'var(--text-muted)', textTransform: 'uppercase' }}>
             ESTIMATED QUOTATION
           </span>
           <span style={{
@@ -85,7 +85,7 @@ export const PriceDisplay: React.FC<PriceDisplayProps> = ({ result, onSaveHistor
           <div className="price-range-title">
             {priceRange} <span style={{ fontSize: '24px', fontWeight: 500 }}>원</span>
           </div>
-          <div style={{ fontSize: '12px', color: 'rgba(255, 255, 255, 0.5)', marginTop: '6px' }}>
+          <div style={{ fontSize: '12px', color: 'var(--text-muted)', marginTop: '6px' }}>
             기본 단가 기준: {formatCurrency(price)}
           </div>
           <div style={{ fontSize: '11px', color: 'var(--color-warning)', marginTop: '4px', fontWeight: 500 }}>
